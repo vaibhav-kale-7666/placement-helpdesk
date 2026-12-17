@@ -4,16 +4,14 @@ Infosys - selection process: Online test covering logical reasoning, mathematica
 
 Wipro - selection process: Online assessment with aptitude, a written communication essay and a coding section, then a business discussion round and an HR round. Wipro - preparation topics: aptitude, essay writing and basic coding. Wipro - criteria and package: minimum 6.0 CGPA, up to 1 active backlog allowed, all branches, package 3.5 to 6.5 LPA.
 
-Capgemini - selection process: Game-based aptitude test, a pseudo-code test and an English communication test, then a technical and HR interview. Capgemini - preparation topics: pseudo-code, aptitude games, grammar and communication. Capgemini - criteria and package: minimum 6.5 CGPA, zero active backlogs, all branches, package 4 to 7.5 LPA.
-
 Cognizant - selection process: Aptitude test, technical test, communication assessment and then an interview. Cognizant - preparation topics: aptitude, programming basics and spoken English. Cognizant - criteria and package: minimum 6.0 CGPA, zero active backlogs, all branches, package 4 to 6.75 LPA.
 
 Accenture - selection process: Cognitive and technical assessment, a coding round and a communication assessment, followed by an interview. Accenture - preparation topics: cognitive ability, networking and cloud basics, coding and communication. Accenture - criteria and package: minimum 6.5 CGPA, zero active backlogs, all branches, package 4.5 to 6.5 LPA.
 
-Movate - selection process: Online test with aptitude and basic programming, then a technical interview on Python, SQL and AI basics, then an HR interview. Movate - preparation topics: Python, SQL, machine learning basics, LLMs and RAG. Movate - criteria and package: minimum 6.0 CGPA, zero active backlogs, only CS, IT and ENTC branches, package 4 to 6 LPA.
+Movate - selection process: Online test with aptitude and basic programming, then a technical interview on Python, SQL and AI basics, then an HR interview. Movate - preparation topics: Python, SQL, DSA, machine learning basics, LLMs API, cloud and RAG. Movate - criteria and package: minimum 6.0 CGPA, zero active backlogs, only CSE, AIDS, AIML and CS branches, package 9 LPA.
 
 Tech Mahindra - selection process: Aptitude and English test, then a technical interview and an HR interview. Tech Mahindra - preparation topics: aptitude, English grammar and programming basics. Tech Mahindra - criteria and package: minimum 6.0 CGPA, up to 1 active backlog allowed, all branches, package 3.25 to 5.5 LPA.
 
-LTIMindtree - selection process: Aptitude and coding test, then a technical interview and an HR interview. LTIMindtree - preparation topics: aptitude, coding, SQL and OOP. LTIMindtree - criteria and package: minimum 7.0 CGPA, zero active backlogs, only CS, IT and ENTC branches, package 4.5 to 6.5 LPA.
+LTIMindtree - selection process: Aptitude and coding test, then a technical interview and an HR interview. LTIMindtree - preparation topics: aptitude, coding, SQL and OOP. LTIMindtree - criteria and package: minimum 7.0 CGPA, zero active backlogs, only CSE, AIDS, AIML and CS biranches, package 4.5 to 6.5 LPA.
 
-Persistent - selection process: Coding test with 2 problems, then technical interviews on data structures and algorithms, then an HR interview. Persistent - preparation topics: data structures and algorithms, DBMS, operating systems and problem solving. Persistent - criteria and package: minimum 7.5 CGPA, zero active backlogs, only CS and IT branches, package 6 to 10 LPA.
+Persistent - selection process: Coding test with 2 problems, then technical interviews on data structures and algorithms, then an HR interview. Persistent - preparation topics: data structures and algorithms, DBMS, operating systems and problem solving. Persistent - criteria and package: minimum 7.5 CGPA, zero active backlogs, only CSE, AIDS, AIML and CS branches, package 6 to 10 LPA.

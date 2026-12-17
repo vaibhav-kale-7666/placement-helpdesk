@@ -1,5 +1,3 @@
-SAMPLE DATA for a fictional college. Replace with your own college placement documents.
-
 Registration rule: Students must register on the placement portal for every drive. Registration for a drive closes 2 days before the drive date.
 
 Minimum eligibility rule: A minimum of 6.0 CGPA (60 percent) is required for any company. CGPA to percentage conversion: percentage = CGPA x 9.5.
@@ -10,12 +8,12 @@ Offer policy: A student who has already received an offer can sit only for Dream
 
 Discipline rule: Registered students who are absent from a drive without a valid reason are debarred from the next 2 drives.
 
-Documents to carry: updated resume, 10th and 12th (or diploma) marksheets, all semester marksheets, college ID card, Aadhaar card, PAN card and 2 passport size photos.
+Documents to carry: updated resume, 10th and 12th (or diploma) marksheets, all semester marksheets, college ID card, Aadhaar card and 2 passport size photos.
 
-Dress code: Formal dress code is compulsory on all drive days.
+Dress code: proper uniform with blazer is compulsory on all drive days.
 
-Resume guidelines: The resume must be one page, without a photo, and must include education, skills, projects and a GitHub link.
+Resume guidelines: The resume must be one or two page and must include education, skills, projects and a GitHub link.
 
-Placement timeline: Aptitude training starts in July, mock interviews are held in August, and placement drives run from September to February.
+Placement timeline: Aptitude training starts in July, mock interviews are held in August, and placement drives run from November to February.
 
-Contact: Placement cell email is placement@example.edu. Office is Room 101, Admin Building.
+Contact: Placement cell email is jyotimoyeekalitaset@sanjivani.edu.in. Office is Room 11 floor, Sanjivani University.

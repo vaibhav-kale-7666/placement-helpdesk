@@ -8,10 +8,10 @@ from google import genai
 from google.genai import types
 
 import db
-
+from embed import embed
 load_dotenv()
 
-MODEL = "gemini-2.5-flash"
+MODEL = "gemini-3.5-flash-lite"
 
 STRICT = (
     "You are the placement helpdesk assistant of a college. Rules: "
@@ -37,7 +37,7 @@ def _make_search_tool(top_k):
     def search_placement_docs(query: str) -> str:
         """Search the college placement documents and return the most relevant passages."""
         col = db.get_client().get_collection("placement")
-        result = col.query(query_texts=[query], n_results=top_k)
+        result = col.query(query_embeddings=embed([query], "RETRIEVAL_QUERY"), n_results=top_k)
         return "\n---\n".join(result["documents"][0])
 
     return search_placement_docs

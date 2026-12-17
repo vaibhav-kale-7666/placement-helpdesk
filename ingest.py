@@ -4,6 +4,7 @@ import glob
 from pypdf import PdfReader
 
 import db
+from embed import embed
 
 MAX_CHUNK = 800   # characters
 OVERLAP = 100
@@ -45,7 +46,9 @@ def main():
         client.delete_collection("placement")
     except Exception:
         pass
-    client.create_collection("placement").add(documents=docs, ids=ids)
+    client.create_collection("placement").add(
+        documents=docs, embeddings=embed(docs, "RETRIEVAL_DOCUMENT"), ids=ids
+    )
     print(f"Stored {len(docs)} chunks.")
 
 
